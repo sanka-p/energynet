@@ -1,0 +1,37 @@
+# DE-LIoT — two-hop around a line-of-sight obstacle — summary — 10° ETX beam
+# one row per (partition height, OAP half-angle)
+# *_at_D1 = values with the SSN at the unobstructed single-hop reach D1
+# peak_gain_pct = largest E_acc(two-hop)/E_acc(no ETX) - 1 over the D grid; blank where the no-ETX SSN banked under 10% of the cell's largest baseline
+# peak_outage_drop_pp = largest (no ETX - two-hop) outage difference, percentage points
+# restored_at_m = separations where the SSN is in outage without ETX but autonomous with two-hop
+obstacle_height_m,oap_deg,D1_m,outage_none_pct_at_D1,outage_2hop_pct_at_D1,outage_1hop_free_pct_at_D1,gain_2hop_vs_none_pct_at_D1,peak_gain_pct,peak_gain_at_m,peak_outage_drop_pp,peak_outage_drop_at_m,restored_at_m
+0.3,10,0.2591,18.448,17.345,0.000,1.016,1.300,0.3238,1.103,0.2591,
+0.3,15,0.4391,5.142,4.356,0.000,1.328,1.871,0.6587,0.957,0.5489,
+0.3,20,0.6555,2.272,1.519,0.000,1.251,1.494,0.9832,0.850,0.8193,
+0.3,25,0.8923,1.140,0.734,0.000,1.034,1.063,1.3385,0.712,1.1154,
+0.3,30,1.1328,0.748,0.362,0.000,0.636,0.789,1.4160,0.413,1.4160,
+0.3,35,1.3697,0.726,0.359,0.000,0.685,0.685,1.3697,0.366,1.3697,
+0.3,40,1.5932,0.363,0.000,0.000,0.585,0.585,1.5932,0.457,1.9916,1.5932
+0.3,45,1.8084,0.366,0.359,0.000,0.512,0.512,1.8084,0.522,2.7125,
+0.3,50,2.0138,0.364,0.000,0.000,0.459,0.459,2.0138,0.482,2.5173,2.0138
+0.3,55,2.2313,0.367,0.000,0.000,0.421,0.421,2.2313,0.546,3.3470,2.2313
+0.3,60,2.5165,0.363,0.000,0.000,0.399,0.399,2.5165,0.363,2.5165,2.5165
+0.6,10,0.2591,98.047,98.047,0.000,,,,0.000,0.1295,
+0.6,15,0.4391,98.047,98.047,0.000,,,,0.007,0.2196,
+0.6,20,0.6555,98.047,98.043,0.000,,0.000,0.9832,0.009,0.3277,
+0.6,25,0.8923,1.140,1.123,0.000,0.292,0.292,0.8923,0.256,1.1154,
+0.6,30,1.1328,0.748,0.729,0.000,0.350,0.350,1.1328,0.061,1.4160,
+0.6,35,1.3697,0.726,0.363,0.000,0.377,0.377,1.3697,0.362,1.3697,
+0.6,40,1.5932,0.363,0.363,0.000,0.388,0.388,1.5932,0.460,1.9916,
+0.6,45,1.8084,0.366,0.365,0.000,0.248,0.347,2.2605,0.382,2.2605,
+0.6,50,2.0138,0.364,0.000,0.000,0.400,0.400,2.0138,0.376,2.5173,2.0138
+0.6,55,2.2313,0.367,0.000,0.000,0.407,0.407,2.2313,0.646,3.3470,2.2313
+0.6,60,2.5165,0.363,0.000,0.000,0.434,0.434,2.5165,0.540,3.1457,2.5165
+
+# section,Two-hop around a line-of-sight obstacle — summary
+# etx_beam_half_angle_deg,10
+# psn_illuminance_lx,800
+# duration_h,168
+# power_profile,atmega328p
+# p_etx_mw,17.48
+# node_model,OAP 10500 lm at 2.0 m drop; datasheet-calibrated (shared with Sec. 5.2): power-law LEH3 PV; eta_EH(P) asymptote 0.863; V-dependent leakage with pre-settled excess held 60 h then decaying (tau 74 h); UVLO +0.2 V with load disconnected while locked; A_PV 76 cm2; SSN face factor 1.0 (full A_PV receives light as in Eq. 7; the PoC and Sec. 5.2 presets use 0.394); ETX 2.39 lm (paper 15 deg LED fit to 355 lx at 15 cm) averaged over the PV aperture; multidirectional receiver (the same modules take OAP and ETX light)

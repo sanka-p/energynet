@@ -1,0 +1,16 @@
+scenario_nodes,bin,without_etx_count,with_etx_count,total_nodes,without_etx_pct,with_etx_pct,delta_pct
+12,Critical,200,168,240,83.3,70.0,-13.3
+12,Low,0,39,240,0.0,16.2,+16.2
+12,Operational,0,0,240,0.0,0.0,+0.0
+12,Healthy,0,0,240,0.0,0.0,+0.0
+12,Energy-rich,40,33,240,16.7,13.8,-2.9
+24,Critical,401,280,480,83.5,58.3,-25.2
+24,Low,17,31,480,3.5,6.5,+2.9
+24,Operational,2,83,480,0.4,17.3,+16.9
+24,Healthy,4,18,480,0.8,3.8,+2.9
+24,Energy-rich,56,68,480,11.7,14.2,+2.5
+36,Critical,624,573,720,86.7,79.6,-7.1
+36,Low,6,37,720,0.8,5.1,+4.3
+36,Operational,1,5,720,0.1,0.7,+0.6
+36,Healthy,4,55,720,0.6,7.6,+7.1
+36,Energy-rich,85,50,720,11.8,6.9,-4.9

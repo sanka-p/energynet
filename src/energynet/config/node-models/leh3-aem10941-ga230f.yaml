@@ -1,0 +1,25 @@
+# Datasheet-calibrated hardware model (store.js NODE_MODEL_DS)
+# PV: Epishine LEH3 low-light power-law fit (35/75/155 uW at 50/100/200 lx)
+pv_low_light_k: 0.52605
+pv_low_light_exp: 1.0744
+pv_modules: 3
+pv_face_factor: 1.0
+enclosure_trans: 0.9
+pv_area_cm2: 76.0
+
+# PMIC: e-peas AEM10941 boost harvest-path efficiency curve
+eh_eta_inf: 0.863
+eh_half_uw: 20.0
+
+# Supercapacitor (CAP-XX GA230F) + PMIC/regulator static leakage & UVLO
+capacitance_f: 0.4
+v_cap_max: 4.5
+v_cap_min: 3.2
+v_restart_delta_v: 0.2
+cap_leak_iref_a: 1.0e-6
+cap_leak_vref: 5.0
+cap_leak_exp: 2.0
+ic_quiescent_a: 0.96e-6
+cap_excess_leak_a: 12.0e-6
+cap_excess_hold_h: 60.0
+cap_excess_tau_h: 74.0

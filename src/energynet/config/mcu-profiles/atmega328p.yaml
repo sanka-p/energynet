@@ -1,0 +1,7 @@
+# ATmega328P PoC prototype power profile (Perera et al. 2026, Fig. 9a PPK II readings)
+name: atmega328p
+label: Paper prototype (ATmega328P)
+standby_mw: 0.78
+data_uplink_mw: 7.77
+internode_mw: 7.56
+deep_sleep_mw: 0.10

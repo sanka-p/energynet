@@ -1,0 +1,35 @@
+# DE-LIoT — two-hop around a 0.6 m line-of-sight obstacle — Narrow (5°) ETX beam
+# a thin partition on the PSN-SSN line at the relay position blocks the direct PSN->SSN ETX beam
+# the ERN sits on top of the partition (collinear in plan view); the partition shades any node whose ray to the OAP passes below its top edge
+# none and 2hop_obstacle share the same partition (same shading); 1hop_free is the unobstructed direct link, i.e. what the obstacle costs
+# xi_star = partition/ERN position (fraction of D from the PSN) with the least two-hop outage
+# D1 = unobstructed single-hop autonomous reach; D = D_over_D1 x D1
+D_over_D1,D_m_10deg,xi_star_10deg,outage_none_pct_10deg,outage_2hop_obstacle_pct_10deg,outage_1hop_free_pct_10deg,eAcc_none_J_10deg,eAcc_2hop_obstacle_J_10deg,eAcc_1hop_free_J_10deg,D_m_15deg,xi_star_15deg,outage_none_pct_15deg,outage_2hop_obstacle_pct_15deg,outage_1hop_free_pct_15deg,eAcc_none_J_15deg,eAcc_2hop_obstacle_J_15deg,eAcc_1hop_free_J_15deg,D_m_20deg,xi_star_20deg,outage_none_pct_20deg,outage_2hop_obstacle_pct_20deg,outage_1hop_free_pct_20deg,eAcc_none_J_20deg,eAcc_2hop_obstacle_J_20deg,eAcc_1hop_free_J_20deg,D_m_25deg,xi_star_25deg,outage_none_pct_25deg,outage_2hop_obstacle_pct_25deg,outage_1hop_free_pct_25deg,eAcc_none_J_25deg,eAcc_2hop_obstacle_J_25deg,eAcc_1hop_free_J_25deg,D_m_30deg,xi_star_30deg,outage_none_pct_30deg,outage_2hop_obstacle_pct_30deg,outage_1hop_free_pct_30deg,eAcc_none_J_30deg,eAcc_2hop_obstacle_J_30deg,eAcc_1hop_free_J_30deg,D_m_35deg,xi_star_35deg,outage_none_pct_35deg,outage_2hop_obstacle_pct_35deg,outage_1hop_free_pct_35deg,eAcc_none_J_35deg,eAcc_2hop_obstacle_J_35deg,eAcc_1hop_free_J_35deg,D_m_40deg,xi_star_40deg,outage_none_pct_40deg,outage_2hop_obstacle_pct_40deg,outage_1hop_free_pct_40deg,eAcc_none_J_40deg,eAcc_2hop_obstacle_J_40deg,eAcc_1hop_free_J_40deg,D_m_45deg,xi_star_45deg,outage_none_pct_45deg,outage_2hop_obstacle_pct_45deg,outage_1hop_free_pct_45deg,eAcc_none_J_45deg,eAcc_2hop_obstacle_J_45deg,eAcc_1hop_free_J_45deg,D_m_50deg,xi_star_50deg,outage_none_pct_50deg,outage_2hop_obstacle_pct_50deg,outage_1hop_free_pct_50deg,eAcc_none_J_50deg,eAcc_2hop_obstacle_J_50deg,eAcc_1hop_free_J_50deg,D_m_55deg,xi_star_55deg,outage_none_pct_55deg,outage_2hop_obstacle_pct_55deg,outage_1hop_free_pct_55deg,eAcc_none_J_55deg,eAcc_2hop_obstacle_J_55deg,eAcc_1hop_free_J_55deg,D_m_60deg,xi_star_60deg,outage_none_pct_60deg,outage_2hop_obstacle_pct_60deg,outage_1hop_free_pct_60deg,eAcc_none_J_60deg,eAcc_2hop_obstacle_J_60deg,eAcc_1hop_free_J_60deg
+0.500,0.1368,0.30,98.047,98.047,0.000,0.0000,0.0000,102.1726,0.2310,0.30,98.047,98.018,0.000,0.0000,0.5303,102.1744,0.3386,0.30,98.047,98.007,0.000,0.0000,1.4579,102.1755,0.4552,0.30,98.047,97.975,0.000,0.0000,2.4437,102.1760,0.5743,0.30,98.047,97.959,0.000,0.0000,3.2896,102.1764,0.6915,0.30,98.047,97.949,0.000,0.0000,3.8863,102.1759,0.8027,0.30,0.000,0.000,0.000,102.1750,102.1757,102.1759,0.9090,0.30,0.000,0.000,0.000,102.1755,102.1762,102.1762,1.0117,0.30,0.000,0.000,0.000,102.1763,102.1772,102.1771,1.1199,0.50,0.000,0.000,0.000,102.1775,102.1792,102.1781,1.2619,0.50,0.000,0.000,0.000,102.1800,102.1805,102.1804
+0.750,0.2052,0.30,98.047,98.047,0.000,0.0000,0.0000,102.1109,0.3466,0.30,98.047,98.047,0.000,0.0000,0.1103,102.1214,0.5079,0.30,98.047,98.018,0.000,0.0000,0.8404,102.1281,0.6828,0.30,98.047,98.014,0.000,0.0000,1.3869,102.1301,0.8614,0.30,0.000,0.000,0.000,102.1200,102.1227,102.1302,1.0372,0.30,0.000,0.000,0.000,102.1214,102.1295,102.1277,1.2040,0.30,0.000,0.000,0.000,102.1226,102.1246,102.1270,1.3635,0.30,0.000,0.000,0.000,102.1241,102.1272,102.1275,1.5176,0.30,0.000,0.000,0.000,102.1260,102.1295,102.1292,1.6798,0.30,0.000,0.000,0.000,102.1293,102.1320,102.1315,1.8928,0.30,0.000,0.000,0.000,102.1358,102.1382,102.1374
+1.000,0.2736,0.30,98.047,98.047,0.000,0.0000,0.0000,89.8466,0.4621,0.30,98.047,98.047,0.000,0.0000,0.0000,89.9283,0.6772,0.30,98.047,98.025,0.000,0.0000,0.4515,89.3793,0.9104,0.30,4.755,4.369,0.000,82.5962,83.5121,89.2803,1.1485,0.30,3.071,1.933,0.000,84.8387,85.9838,89.2197,1.3830,0.30,1.907,1.116,0.000,86.0896,87.3388,89.1764,1.6053,0.30,1.496,0.738,0.000,86.8946,88.1976,89.2175,1.8180,0.30,1.124,0.375,0.000,87.3624,88.7048,89.1840,2.0235,0.30,0.757,0.363,0.000,87.5894,88.9505,89.0666,2.2398,0.30,0.750,0.000,0.000,87.8181,89.2103,89.0267,2.5238,0.30,0.735,0.000,0.000,88.1348,89.6280,89.0922
+1.250,0.3420,0.30,98.047,98.047,45.134,0.0000,0.0000,50.5452,0.5776,0.30,98.047,98.047,51.827,0.0000,0.0000,45.9108,0.8465,0.30,63.111,62.785,52.988,37.6565,37.8242,44.9877,1.1381,0.30,58.676,57.958,51.882,41.2510,41.7109,45.5194,1.4357,0.30,55.156,53.971,51.204,43.4839,44.0554,46.2307,1.7287,0.30,52.880,52.186,50.368,44.8434,45.4599,46.7599,2.0067,0.30,52.017,50.981,49.832,45.7015,46.3285,47.1356,2.2725,0.30,51.476,50.226,49.920,46.0671,46.6996,47.1873,2.5293,0.30,51.371,50.436,50.113,46.0183,46.6571,46.9238,2.7997,0.30,52.057,51.156,51.231,45.5186,46.1667,46.2570,3.1547,0.30,54.222,53.087,53.676,44.0472,44.7235,44.6290
+1.500,0.4104,0.30,98.047,98.047,74.020,0.0000,0.0000,30.1405,0.6931,0.30,98.047,98.047,82.435,0.0000,0.0000,23.2832,1.0158,0.30,91.429,91.429,84.040,16.9743,16.9743,22.0222,1.3657,0.30,87.814,87.315,84.040,19.7222,19.9413,22.5868,1.7228,0.30,84.956,84.699,82.489,21.6615,21.9393,23.4828,2.0745,0.30,83.177,82.380,81.646,22.9601,23.2587,24.2229,2.4080,0.30,82.351,81.837,80.211,23.8327,24.1401,24.7745,2.7270,0.30,81.728,80.671,80.637,24.2513,24.5570,24.9851,3.0352,0.30,81.784,80.412,80.465,24.2735,24.5777,24.8652,3.3597,0.30,82.083,81.896,81.354,23.8056,24.1099,24.2865,3.7857,0.50,84.270,83.695,84.044,22.3293,22.4428,22.7056
+
+# section,Two-hop around a line-of-sight obstacle
+# obstacle_height_m,0.6
+# psn_illuminance_lx,800
+# etx_beam_half_angle_deg,5
+# policy,A (aggressive)
+# power_profile,atmega328p
+# duration_h,168
+# p_etx_mw,17.48
+# node_model,OAP 10500 lm at 2.0 m drop; datasheet-calibrated (shared with Sec. 5.2): power-law LEH3 PV; eta_EH(P) asymptote 0.863; V-dependent leakage with pre-settled excess held 60 h then decaying (tau 74 h); UVLO +0.2 V with load disconnected while locked; A_PV 76 cm2; SSN face factor 1.0 (full A_PV receives light as in Eq. 7; the PoC and Sec. 5.2 presets use 0.394); ETX 2.39 lm (paper 15 deg LED fit to 355 lx at 15 cm) averaged over the PV aperture; multidirectional receiver (the same modules take OAP and ETX light)
+# d_over_d1,0.5 0.75 1 1.25 1.5
+# xi_probed,0.3 0.5 0.7
+# D1_m_10deg,0.2736
+# D1_m_15deg,0.4621
+# D1_m_20deg,0.6772
+# D1_m_25deg,0.9104
+# D1_m_30deg,1.1485
+# D1_m_35deg,1.3830
+# D1_m_40deg,1.6053
+# D1_m_45deg,1.8180
+# D1_m_50deg,2.0235
+# D1_m_55deg,2.2398
+# D1_m_60deg,2.5238

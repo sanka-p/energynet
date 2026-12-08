@@ -1,0 +1,58 @@
+# DE-LIoT — two-hop vs single-hop autonomous reach vs relay position — 10° ETX beam
+# D1 = furthest PSN-SSN separation the SSN holds indefinitely on direct single-hop ETX
+# D2(xi) = the same with the ERN at xi = d(PSN,ERN)/D on the PSN-SSN line
+# reach_ratio = D2/D1; below 1 the relay reaches less far than the direct link
+# steady state: zero outage over 168 h and settled V_cap; bisection to 0.002 m
+xi,D2_m_10deg,reach_ratio_10deg,D2_m_15deg,reach_ratio_15deg,D2_m_20deg,reach_ratio_20deg,D2_m_25deg,reach_ratio_25deg,D2_m_30deg,reach_ratio_30deg,D2_m_35deg,reach_ratio_35deg,D2_m_40deg,reach_ratio_40deg,D2_m_45deg,reach_ratio_45deg,D2_m_50deg,reach_ratio_50deg,D2_m_55deg,reach_ratio_55deg,D2_m_60deg,reach_ratio_60deg
+0.10,0.2579,0.9953,0.4391,1.0000,0.6555,1.0000,0.8923,1.0000,1.1328,1.0000,1.3697,1.0000,1.5945,1.0008,1.8084,1.0000,2.0138,1.0000,2.2313,1.0000,2.5165,1.0000
+0.20,0.2554,0.9860,0.4391,1.0000,0.6555,1.0000,0.8911,0.9986,1.1328,1.0000,1.3697,1.0000,1.5932,1.0000,1.8084,1.0000,2.0138,1.0000,2.2313,1.0000,2.5165,1.0000
+0.30,0.2530,0.9767,0.4379,0.9972,0.6542,0.9982,0.8911,0.9986,1.1328,1.0000,1.3697,1.0000,1.5932,1.0000,1.8084,1.0000,2.0138,1.0000,2.2313,1.0000,2.5165,1.0000
+0.40,0.2518,0.9720,0.4367,0.9945,0.6542,0.9982,0.8911,0.9986,1.1328,1.0000,1.3697,1.0000,1.5932,1.0000,1.8072,0.9993,2.0138,1.0000,2.2313,1.0000,2.5177,1.0005
+0.50,0.2494,0.9627,0.4355,0.9917,0.6542,0.9982,0.8911,0.9986,1.1328,1.0000,1.3685,0.9991,1.5932,1.0000,1.8084,1.0000,2.0138,1.0000,2.2313,1.0000,2.5177,1.0005
+0.60,0.2470,0.9534,0.4343,0.9890,0.6542,0.9982,0.8911,0.9986,1.1328,1.0000,1.3697,1.0000,1.5945,1.0008,1.8084,1.0000,2.0138,1.0000,2.2313,1.0000,2.5177,1.0005
+0.70,0.2458,0.9487,0.4331,0.9862,0.6530,0.9963,0.8923,1.0000,1.1340,1.0011,1.3697,1.0000,1.5945,1.0008,1.8096,1.0007,2.0150,1.0006,2.2313,1.0000,2.5177,1.0005
+0.80,0.2446,0.9440,0.4307,0.9807,0.6518,0.9945,0.8923,1.0000,1.1340,1.0011,1.3721,1.0018,1.5969,1.0023,1.8108,1.0013,2.0162,1.0012,2.2325,1.0005,2.5190,1.0010
+0.90,0.2434,0.9394,0.4295,0.9780,0.6506,0.9926,0.8899,0.9973,1.1340,1.0011,1.3733,1.0026,1.5993,1.0038,1.8144,1.0033,2.0198,1.0030,2.2362,1.0022,2.5238,1.0029
+
+# section,Relay reach ratio D2(xi)/D1 (replaces the G_MH(xi) figure)
+# psn_illuminance_lx,800
+# etx_beam_half_angle_deg,10
+# policy,A (aggressive)
+# power_profile,atmega328p
+# duration_h,168
+# p_etx_mw,17.48
+# node_model,OAP 10500 lm at 2.0 m drop; datasheet-calibrated (shared with Sec. 5.2): power-law LEH3 PV; eta_EH(P) asymptote 0.863; V-dependent leakage with pre-settled excess held 60 h then decaying (tau 74 h); UVLO +0.2 V with load disconnected while locked; A_PV 76 cm2; SSN face factor 1.0 (full A_PV receives light as in Eq. 7; the PoC and Sec. 5.2 presets use 0.394); ETX 2.39 lm (paper 15 deg LED fit to 355 lx at 15 cm) averaged over the PV aperture; multidirectional receiver (the same modules take OAP and ETX light)
+# bisection_tolerance_m,0.002
+# D1_m_10deg,0.2591
+# best_xi_10deg,0.1
+# best_reach_ratio_10deg,0.9953
+# D1_m_15deg,0.4391
+# best_xi_15deg,0.1
+# best_reach_ratio_15deg,1.0000
+# D1_m_20deg,0.6555
+# best_xi_20deg,0.1
+# best_reach_ratio_20deg,1.0000
+# D1_m_25deg,0.8923
+# best_xi_25deg,0.1
+# best_reach_ratio_25deg,1.0000
+# D1_m_30deg,1.1328
+# best_xi_30deg,0.7
+# best_reach_ratio_30deg,1.0011
+# D1_m_35deg,1.3697
+# best_xi_35deg,0.9
+# best_reach_ratio_35deg,1.0026
+# D1_m_40deg,1.5932
+# best_xi_40deg,0.9
+# best_reach_ratio_40deg,1.0038
+# D1_m_45deg,1.8084
+# best_xi_45deg,0.9
+# best_reach_ratio_45deg,1.0033
+# D1_m_50deg,2.0138
+# best_xi_50deg,0.9
+# best_reach_ratio_50deg,1.0030
+# D1_m_55deg,2.2313
+# best_xi_55deg,0.9
+# best_reach_ratio_55deg,1.0022
+# D1_m_60deg,2.5165
+# best_xi_60deg,0.9
+# best_reach_ratio_60deg,1.0029

@@ -1,0 +1,73 @@
+"""Phase 3 network-level multi-hop ETX routing package (feature/deployment_nrf parity)."""
+
+from .deployments import NetworkScene, build_corridor, build_deployment, build_office, build_storage
+from .engine import NetworkNodeResult, NetworkRunResult, run_network_batch, run_network_scalar
+from .metrics import (
+    BIN_CENTERS,
+    BIN_LABELS_PAPER,
+    ENERGY_BINS,
+    W1_MAX,
+    DistributionMetrics,
+    bin_counts,
+    bin_index,
+    compute_distribution_metrics,
+    en_of,
+    js_fixed,
+    wasserstein_1d,
+)
+from .physics import (
+    ambient_illum_3d,
+    etx_lux_at_3d,
+    harvest_power_net,
+    illuminance_at_3d,
+    leakage_power_net,
+    normalized_energy,
+    pv_power_at_lux_net,
+    receiver_aperture_m2_net,
+    role_from_vpv,
+    threshold_voltage,
+    vpv_from_illum,
+)
+from .rng import js_round, js_round2, js_round3, mulberry32
+from .routing import etx_floor_v, greedy_route_step, ssn_critical_now
+
+__all__ = [
+    "BIN_CENTERS",
+    "BIN_LABELS_PAPER",
+    "ENERGY_BINS",
+    "W1_MAX",
+    "DistributionMetrics",
+    "NetworkNodeResult",
+    "NetworkRunResult",
+    "NetworkScene",
+    "ambient_illum_3d",
+    "bin_counts",
+    "bin_index",
+    "build_corridor",
+    "build_deployment",
+    "build_office",
+    "build_storage",
+    "compute_distribution_metrics",
+    "en_of",
+    "etx_floor_v",
+    "etx_lux_at_3d",
+    "greedy_route_step",
+    "harvest_power_net",
+    "illuminance_at_3d",
+    "js_fixed",
+    "js_round",
+    "js_round2",
+    "js_round3",
+    "leakage_power_net",
+    "mulberry32",
+    "normalized_energy",
+    "pv_power_at_lux_net",
+    "receiver_aperture_m2_net",
+    "role_from_vpv",
+    "run_network_batch",
+    "run_network_scalar",
+    "ssn_critical_now",
+    "threshold_voltage",
+    "vpv_from_illum",
+    "wasserstein_1d",
+]

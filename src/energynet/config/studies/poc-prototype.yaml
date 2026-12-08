@@ -1,0 +1,36 @@
+# PoC paper prototype configuration (Perera et al., OSN 2026)
+# Lux-specified nodes: 2 PSNs at 1000 lx (face 1.0), 1 shadowed SSN at 150 lx (face 0.394)
+profile: atmega328p
+node_model: leh3-aem10941-ga230f
+
+psn_lux: 1000.0
+oap_flux_lm: 10500.0
+oap_y_m: 2.8
+node_y_m: 0.8
+psn_face: 1.0
+ssn_face: 0.394
+
+etx_lumen: 2.39
+p_etx_w: 0.01748
+
+step_s: 2.0
+hours: 48.0
+ss_hours: 168.0
+policy: A
+theta_res: 0.0
+theta_crit: 0.2
+timing_mode: derived
+n_etx: 6
+t_burst_max_s: .inf
+
+oap_angles_deg: [10, 15, 20, 25, 30, 35, 40, 45, 50, 55, 60]
+etx_beams_deg: [5, 10, 15, 20, 30]
+d_min_m: 0.05
+d_max_m: 5.0
+d_points: 200
+eps_d_m: 0.002
+settle_eps_v: 0.005
+
+quirks:
+  burst_carryover: true
+  bill_locked_donor: true

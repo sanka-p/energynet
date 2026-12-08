@@ -1,0 +1,214 @@
+[
+  {
+    "id": "sh_polA_10deg_5beam_D025",
+    "oapFluxLm": 10500,
+    "psnTargetLx": 800,
+    "traceStride": 2,
+    "params": {
+      "topology": "singleHop",
+      "oapHalfAngleDeg": 10,
+      "beamHalfAngleDeg": 5,
+      "overrideL": 0.25,
+      "policy": "A",
+      "thetaRes": 0.0,
+      "thetaCrit": 0.2,
+      "profileKey": "atmega328p",
+      "hours": 4,
+      "etxEnabled": true,
+      "timingMode": "derived",
+      "elecPowerMw": 17.48,
+      "seriesDtOverride": 10
+    }
+  },
+  {
+    "id": "sh_polB_10deg_5beam_D025",
+    "oapFluxLm": 10500,
+    "psnTargetLx": 800,
+    "traceStride": 2,
+    "params": {
+      "topology": "singleHop",
+      "oapHalfAngleDeg": 10,
+      "beamHalfAngleDeg": 5,
+      "overrideL": 0.25,
+      "policy": "B",
+      "thetaRes": 0.5,
+      "thetaCrit": 0.2,
+      "profileKey": "atmega328p",
+      "hours": 4,
+      "etxEnabled": true,
+      "timingMode": "derived",
+      "elecPowerMw": 17.48,
+      "seriesDtOverride": 10
+    }
+  },
+  {
+    "id": "sh_polC_10deg_5beam_D025",
+    "oapFluxLm": 10500,
+    "psnTargetLx": 800,
+    "traceStride": 2,
+    "params": {
+      "topology": "singleHop",
+      "oapHalfAngleDeg": 10,
+      "beamHalfAngleDeg": 5,
+      "overrideL": 0.25,
+      "policy": "C",
+      "thetaRes": 0.5,
+      "thetaCrit": 0.2,
+      "profileKey": "atmega328p",
+      "hours": 4,
+      "etxEnabled": true,
+      "timingMode": "derived",
+      "elecPowerMw": 17.48,
+      "seriesDtOverride": 10
+    }
+  },
+  {
+    "id": "sh_noetx_10deg_D030_uvlo",
+    "oapFluxLm": 10500,
+    "psnTargetLx": 800,
+    "traceStride": 2,
+    "params": {
+      "topology": "singleHop",
+      "oapHalfAngleDeg": 10,
+      "beamHalfAngleDeg": 5,
+      "overrideL": 0.30,
+      "policy": "A",
+      "thetaRes": 0.0,
+      "thetaCrit": 0.2,
+      "profileKey": "atmega328p",
+      "hours": 8,
+      "etxEnabled": false,
+      "timingMode": "derived",
+      "elecPowerMw": 17.48,
+      "seriesDtOverride": 20
+    }
+  },
+  {
+    "id": "sh_polC_10deg_5beam_D032_critical",
+    "oapFluxLm": 10500,
+    "psnTargetLx": 800,
+    "traceStride": 2,
+    "params": {
+      "topology": "singleHop",
+      "oapHalfAngleDeg": 10,
+      "beamHalfAngleDeg": 5,
+      "overrideL": 0.32,
+      "policy": "C",
+      "thetaRes": 0.5,
+      "thetaCrit": 0.2,
+      "profileKey": "atmega328p",
+      "hours": 8,
+      "etxEnabled": true,
+      "timingMode": "derived",
+      "elecPowerMw": 17.48,
+      "seriesDtOverride": 20
+    }
+  },
+  {
+    "id": "sh_fixed_15deg_15beam_D045",
+    "oapFluxLm": 10500,
+    "psnTargetLx": 800,
+    "traceStride": 2,
+    "params": {
+      "topology": "singleHop",
+      "oapHalfAngleDeg": 15,
+      "beamHalfAngleDeg": 15,
+      "overrideL": 0.45,
+      "policy": "A",
+      "thetaRes": 0.0,
+      "thetaCrit": 0.2,
+      "profileKey": "atmega328p",
+      "hours": 4,
+      "etxEnabled": true,
+      "timingMode": "fixed",
+      "nEtx": 6,
+      "elecPowerMw": 17.48,
+      "seriesDtOverride": 10
+    }
+  },
+  {
+    "id": "sh_fixed_polB_15deg_15beam_D045",
+    "oapFluxLm": 10500,
+    "psnTargetLx": 800,
+    "traceStride": 2,
+    "params": {
+      "topology": "singleHop",
+      "oapHalfAngleDeg": 15,
+      "beamHalfAngleDeg": 15,
+      "overrideL": 0.45,
+      "policy": "B",
+      "thetaRes": 0.5,
+      "thetaCrit": 0.2,
+      "profileKey": "atmega328p",
+      "hours": 4,
+      "etxEnabled": true,
+      "timingMode": "fixed",
+      "nEtx": 6,
+      "elecPowerMw": 17.48,
+      "seriesDtOverride": 10
+    }
+  },
+  {
+    "id": "sh_wrap_carryover_psn410lx",
+    "oapFluxLm": 10500,
+    "psnTargetLx": 410,
+    "traceStride": 2,
+    "params": {
+      "topology": "singleHop",
+      "oapHalfAngleDeg": 30,
+      "beamHalfAngleDeg": 5,
+      "overrideL": 0.50,
+      "policy": "A",
+      "thetaRes": 0.0,
+      "thetaCrit": 0.2,
+      "profileKey": "atmega328p",
+      "hours": 6,
+      "etxEnabled": true,
+      "timingMode": "derived",
+      "elecPowerMw": 17.48,
+      "seriesDtOverride": 10
+    }
+  },
+  {
+    "id": "sh_wide_60deg_30beam_D250",
+    "oapFluxLm": 10500,
+    "psnTargetLx": 800,
+    "traceStride": 2,
+    "params": {
+      "topology": "singleHop",
+      "oapHalfAngleDeg": 60,
+      "beamHalfAngleDeg": 30,
+      "overrideL": 2.50,
+      "policy": "A",
+      "thetaRes": 0.0,
+      "thetaCrit": 0.2,
+      "profileKey": "atmega328p",
+      "hours": 4,
+      "etxEnabled": true,
+      "timingMode": "derived",
+      "elecPowerMw": 17.48,
+      "seriesDtOverride": 10
+    }
+  },
+  {
+    "id": "sh_polA_30deg_10beam_D115_fine",
+    "oapFluxLm": 10500,
+    "psnTargetLx": 800,
+    "traceStride": 5,
+    "params": {
+      "topology": "singleHop",
+      "oapHalfAngleDeg": 30,
+      "beamHalfAngleDeg": 10,
+      "overrideL": 1.15,
+      "policy": "A",
+      "thetaRes": 0.0,
+      "thetaCrit": 0.2,
+      "profileKey": "atmega328p",
+      "hours": 6,
+      "etxEnabled": true,
+      "timingMode": "derived",
+      "elecPowerMw": 17.48,
+      "seriesDtOverride": 4
+    }
+  }
+]

@@ -1,0 +1,84 @@
+{
+  "rng_seeds": [1, 2, 7, 20, 42, 12345],
+  "rng_count": 16,
+  "cases": [
+    {
+      "id": "office_n12_dg_a_noetx_4h",
+      "deployment": "office",
+      "n_nodes": 12,
+      "seed": 1,
+      "beam": "narrow",
+      "routing": "distanceGreedy",
+      "alpha": 0.5,
+      "policy": "aggressive",
+      "etx_enabled": false,
+      "hours": 4,
+      "sample_every_steps": 300
+    },
+    {
+      "id": "office_n12_dg_a_etx_4h",
+      "deployment": "office",
+      "n_nodes": 12,
+      "seed": 1,
+      "beam": "narrow",
+      "routing": "distanceGreedy",
+      "alpha": 0.5,
+      "policy": "aggressive",
+      "etx_enabled": true,
+      "hours": 4,
+      "sample_every_steps": 300
+    },
+    {
+      "id": "office_n12_ea04_a_etx_4h",
+      "deployment": "office",
+      "n_nodes": 12,
+      "seed": 1,
+      "beam": "narrow",
+      "routing": "energyAware",
+      "alpha": 0.4,
+      "policy": "aggressive",
+      "etx_enabled": true,
+      "hours": 4,
+      "sample_every_steps": 300
+    },
+    {
+      "id": "storage_n12_ea04_c_etx_4h",
+      "deployment": "storage",
+      "n_nodes": 12,
+      "seed": 1,
+      "beam": "narrow",
+      "routing": "energyAware",
+      "alpha": 0.4,
+      "policy": "criticality",
+      "etx_enabled": true,
+      "hours": 4,
+      "sample_every_steps": 300
+    },
+    {
+      "id": "corridor_n24_dg_b_etx_4h",
+      "deployment": "corridor",
+      "n_nodes": 24,
+      "seed": 1,
+      "beam": "narrow",
+      "routing": "distanceGreedy",
+      "alpha": 0.5,
+      "policy": "fixedReserve",
+      "etx_enabled": true,
+      "hours": 4,
+      "sample_every_steps": 300
+    },
+    {
+      "id": "office_n12_wide_dg_a_etx_4h",
+      "deployment": "office",
+      "n_nodes": 12,
+      "seed": 1,
+      "beam": "wide",
+      "routing": "distanceGreedy",
+      "alpha": 0.5,
+      "policy": "aggressive",
+      "etx_enabled": true,
+      "hours": 4,
+      "sample_every_steps": 300
+    }
+  ]
+}

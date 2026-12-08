@@ -1,0 +1,16 @@
+# Global DE-LIoT network timing and canonical geometry defaults (store.js & multiHopGeometry.js)
+t_int_s: 3600.0
+t_data_net_s: 9.53
+t_data_net_rec_s: 40.0
+t_energy_net_s: 40.0
+t_energy_net_rec_s: 450.0
+t_burst_min_s: 5.0
+rec_min_s: 20.0
+rec_max_s: 6000.0
+step_s: 2.0
+default_n_etx: 6
+
+# Canonical OAP/node vertical geometry and calibration reference
+oap_y_m: 2.8
+node_y_m: 0.8
+oap_ref_flux_lm: 11185.0
